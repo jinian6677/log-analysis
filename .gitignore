@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+logs/
+output/
+.vscode/
+.idea/
+
+# 保留一份报告样本给面试官看
+!output/report_sample.txt
